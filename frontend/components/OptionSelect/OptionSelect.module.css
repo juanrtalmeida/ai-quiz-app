@@ -1,0 +1,69 @@
+.optionsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.label {
+  font-size: 13px;
+  color: #666;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.optionButton {
+  text-align: left;
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: 1.5px solid #e0e0e0;
+  background: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.2s ease;
+  color: #333;
+  font-size: 14px;
+}
+
+.optionButton:hover:not(:disabled) {
+  border-color: #ccc;
+  background: #fafafa;
+}
+
+.optionButton:disabled {
+  cursor: not-allowed;
+}
+
+.optionSelected {
+  border: 2px solid #6366f1;
+  background: #eef2ff;
+  color: #333;
+}
+
+.optionSelected:hover:not(:disabled) {
+  background: #e0e7ff;
+}
+
+.correctMark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  background: #16a34a;
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.optionText {
+  flex: 1;
+}
+
+.optionCheckIcon {
+  margin-left: 12px;
+}
+

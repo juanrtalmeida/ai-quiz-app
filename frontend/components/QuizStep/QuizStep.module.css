@@ -1,0 +1,78 @@
+.stepTitle {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #1a1a1a;
+}
+
+.quizMeta {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.questionCard {
+  border-radius: 8px;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  margin-bottom: 16px;
+}
+.correctText {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.incorrectText {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.subtleText {
+  font-size: 13px;
+  color: #666;
+}
+
+.navigationRow {
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+/* Added styles to replace inline styles from the component */
+.questionText {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.submitWrap {
+  margin-top: 12px;
+}
+
+.primaryButton {
+  background: #111827;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.feedbackWrap {
+  margin-top: 12px;
+}
+
+.feedbackMessage {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.correctAnswer {
+  font-weight: 600;
+}
+

@@ -1,0 +1,40 @@
+.editStepContainer{
+  position: relative;
+}
+
+
+.scrollArea {
+  max-height: 90dvh;
+  overflow-y: auto;
+  padding-right: 8px;
+  padding-bottom: 150px;
+}
+
+.optionsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  margin: 30px 0;
+}
+
+.footerActions {
+  height: 8dvh;
+  bottom: 0;
+  width: 100%;
+  position: absolute;
+  background: linear-gradient(0deg,#F8F8F9 0%, rgba(252, 252, 252, 0) 100%);
+  display: flex;
+  align-items: flex-end;
+  padding: 20px 0;
+  justify-content: center;
+  gap: 20px;
+}
+
